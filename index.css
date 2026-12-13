@@ -1,0 +1,133 @@
+@font-face {
+    font-family: IranSense;
+    src: url("/assets/fonts/woff2/IRANSansX-Medium.woff2");
+
+}
+body {
+    font-family: IranSense;
+    background-image:
+        url("/assets/image/photo1786623306(1).jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+/* ================= SIDEBAR ================= */
+.sidebar {
+    z-index: 1000;
+}
+/* منوی سمت راست */
+.sidebar li {
+    width: 100%;
+    padding: 10px 20px;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+.sidebar li:hover {
+    background-color: #ffffff89;
+    border-radius: 8px;
+}
+/* ================= HOME ================= */
+.home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+.laptop-text {
+    top: 18%;
+    width: 55%;
+}
+/* ================= SECTIONS ================= */
+.content {
+    margin-right: 25%;
+}
+/* ================= MOBILE ================= */
+@media (max-width: 767px) {
+    .home {
+        min-height: auto;
+        padding-top: 30px;
+        padding-bottom: 50px;
+    }
+    .laptop-text {
+        top: 30%;
+        width: 55%;
+    }
+    .laptop-text h1 {
+        font-size: 16px;
+    }
+    .laptop-text h3 {
+        font-size: 12px;
+    }
+    .laptop-text p {
+        font-size: 9px;
+        margin-bottom: 0;
+    }
+    .content {
+        margin-right: 0;
+    }
+}
+/* ================= ANIMATIONS ================= */
+/* ظاهر شدن کلی محتوا */
+.content {
+    animation: fadeIn 1s ease;
+}
+
+
+/* انیمیشن متن Home */
+.laptop-text {
+    animation: slideUp 1.2s ease;
+}
+/* انیمیشن بخش‌ها */
+section {
+    animation: fadeUp 1s ease;
+}
+/* کارت‌های تجربه */
+.card {
+    transition: 0.3s;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+/* آیکون مهارت‌ها */
+#skills i {
+    display: inline-block;
+    transition: 0.3s;
+}
+#skills i:hover {
+    transform: translateY(-8px) scale(1.1);
+}
+/* لینک‌های منو */
+.sidebar li {
+    transition: 0.3s;
+}
+.sidebar li:hover {
+    transform: translateX(-5px);
+}
+/* ================= KEYFRAMES ================= */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translate(-50%, 30px);
+    }
+    to {
+        opacity: 1;
+        transform: translate(-50%, 0);
+    }
+}
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
